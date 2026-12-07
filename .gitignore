@@ -1,0 +1,29 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Логи и временные файлы
+*.log
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Артефакты Docker / локальные данные
+db-data/
+docker-compose.override.yml
+
+# .env закоммичен осознанно: в нём только значения для локальной разработки
+# (см. README, раздел «Переменные окружения»).
+# В реальном проекте строку ниже нужно раскомментировать, а .env.example оставить.
+# .env

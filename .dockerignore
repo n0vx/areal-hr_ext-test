@@ -1,0 +1,10 @@
+.git
+.gitignore
+node_modules
+**/node_modules
+**/dist
+docs
+README.md
+docker-compose.override.yml
+db-data
+*.log
