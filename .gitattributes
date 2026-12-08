@@ -1,0 +1,15 @@
+# Нормализация переводов строк: в репозитории и в рабочей копии всегда LF.
+# Без этого Git for Windows с core.autocrlf=true отдаёт Dockerfile с CRLF,
+# и сборка контейнера падает на "/bin/sh^M: not found".
+* text=auto eol=lf
+
+# Бинарные файлы не нормализуем
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
