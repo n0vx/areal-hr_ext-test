@@ -45,7 +45,7 @@
         </mxCell>
 
         <!-- ===== Кадровые операции, история, файлы ===== -->
-        <mxCell id="hr_operations" value="&lt;b&gt;hr_operations&lt;/b&gt;&lt;hr&gt;PK id : integer&lt;br&gt;FK employee_id → employees.id&lt;br&gt;type : hr_operation_type&lt;br&gt;operation_date : date&lt;br&gt;FK department_id → departments.id (hire, department_change)&lt;br&gt;FK position_id → positions.id (hire)&lt;br&gt;salary : numeric(12,2) (hire, salary_change)&lt;br&gt;comment : text&lt;br&gt;FK created_by → users.id&lt;br&gt;created_at : timestamptz&lt;br&gt;updated_at : timestamptz&lt;br&gt;&lt;font color=&quot;#999999&quot;&gt;deleted_at : timestamptz&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="hr_operations" value="&lt;b&gt;hr_operations&lt;/b&gt;&lt;hr&gt;PK id : integer&lt;br&gt;FK employee_id → employees.id&lt;br&gt;type : hr_operation_type&lt;br&gt;operation_date : date&lt;br&gt;FK department_id → departments.id (hire, department_change)&lt;br&gt;FK position_id → positions.id (hire, department_change)&lt;br&gt;salary : numeric(12,2) (hire, salary_change)&lt;br&gt;comment : text&lt;br&gt;FK created_by → users.id&lt;br&gt;created_at : timestamptz&lt;br&gt;updated_at : timestamptz&lt;br&gt;&lt;font color=&quot;#999999&quot;&gt;deleted_at : timestamptz&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=6;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
           <mxGeometry x="880" y="90" width="380" height="270" as="geometry" />
         </mxCell>
 

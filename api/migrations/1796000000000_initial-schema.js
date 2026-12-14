@@ -236,9 +236,9 @@ exports.up = (pgm) => {
            AND salary        IS NOT NULL
            AND department_id IS NULL
            AND position_id   IS NULL)
+        -- при переводе можно указать новую должность, salary здесь не меняем
         OR (type = 'department_change'
            AND department_id IS NOT NULL
-           AND position_id   IS NULL
            AND salary        IS NULL)
         OR (type = 'dismissal'
            AND department_id IS NULL
