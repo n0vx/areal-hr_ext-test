@@ -6,6 +6,10 @@ import { quasar, transformAssetUrls } from '@quasar/vite-plugin';
 // Корневой .env лежит на уровень выше (app/..), чтобы APP_PORT/API_PORT
 // были общими для фронтенда, API и docker-compose.
 const envDir = fileURLToPath(new URL('..', import.meta.url));
+// Quasar подставляет путь в @import, поэтому он должен быть абсолютным.
+const sassVariables = fileURLToPath(
+  new URL('./src/css/quasar.variables.scss', import.meta.url)
+);
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, envDir, '');
@@ -14,7 +18,7 @@ export default defineConfig(({ mode }) => {
     envDir,
     plugins: [
       vue({ template: { transformAssetUrls } }),
-      quasar({ sassVariables: 'src/css/quasar.variables.scss' }),
+      quasar({ sassVariables }),
     ],
     resolve: {
       alias: {
